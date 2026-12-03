@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     .child{
+            width: 100px;
+            height: 100px;
+            background-color: aqua;
+            border: 2px solid green;
+            transform:rotateX(90deg);
+            /* margin-top: 100px; */
+          /*  transform:rotateZ(180deg); 
+          transform: rotate3d(1,2,0,180deg); */
+          /*transform:scale(1,2);*/ 
+          /*transform:skew(45deg , 80deg); */
+          /* transform:translate(100px,200px); */
+          /* transform:translateX(200px); */
+            
+        }
+        .parent {
+             width: 100px;
+            height: 100px;
+            background-color: grey;
+            border: 2px solid yellow;
+            /* transform:rotateX(70deg); */
+            perspective:100px;
+
+        }
+    </style>
+</head>
+<body>
+    <div class="parent"></div>
+        <div class ="child">box1</div>
+    </div>
+    
+</body>
+</html>

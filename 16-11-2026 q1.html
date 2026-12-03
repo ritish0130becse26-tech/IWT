@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+.child{
+
+    width:100px;
+    height:100px;
+    background-color:burlywood;
+    border:2px double blue;
+     animation-name: animation1;
+    animation-duration: 6s;
+    position:relative;
+    animation-iteration-count:infinite;
+    animation-direction: alternate; 
+   
+}
+@keyframes animation1{
+    /* 15%{background-color: greenyellow;}
+    30%{background-color:aquamarine;}
+      45%{background-color: rgb(0, 0, 0);}
+    60%{background-color:rgb(245, 217, 6);}
+      75%{background-color: rgb(154, 65, 52);}
+    90%{background-color:rgb(163, 20, 220);}
+      100%{background-color:rgb(29, 79, 215);} */
+      0% { background-color: antiquewhite;;
+        left: 0;
+        top: 0;
+      }
+      25% { background-color: burlywood;;
+        left: 500px;
+        top: 0;
+      }
+      50% { background-color: aqua;
+        left: 500px;
+        top: 500px;
+      }
+      75% { background-color: greenyellow;
+        left: 0;
+        top: 500px;
+      }
+      100% { background-color: brown;
+        left: 0;
+        top: 0;
+      }
+}
+
+    </style>
+</head>
+<body>
+    
+
+
+    <div class="child">box1</div>
+</body>
+</html>

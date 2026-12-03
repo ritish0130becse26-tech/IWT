@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .child{
+            height:200px;
+            width:200px;
+            background-color: yellow;
+            border:3px solid black;
+            /*  animation-name:animation1; */
+            /* animation-duration:10s;  */  
+            /* animation-delay: 2s; 
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+             */
+            animation: animation1 5s , animation2 5s ;
+            position:relative; 
+              animation-fill-mode:forwards; 
+
+        }
+        @keyframes animation2{
+            from{
+                transform:rotate(45deg);
+            }
+            to{
+                transform:rotate(85deg);
+            }
+        }
+        @keyframes animation1{    
+             /* from{  
+                background-color: red; 
+             }
+        
+              to{ 
+                background-color: blue;
+            }  
+             /* 0%{  
+                background-color: red;
+        }
+        20%{
+            background-color: blue;;
+        }
+        40%{
+            background-color: yellow;
+        }
+        60%{
+            background-color: purple;
+        }
+        80%{
+            background-color: aqua;
+        }
+        100%{
+            background-color: pink;
+         } */
+          from{
+            /* transform:translateX(0px); */
+            left:0px;
+            background-color: red;
+          }
+          to{
+            /* transform:translateX(500px); */
+            left:500px;
+            background-color: blue;
+          }
+    }
+    </style>
+</head>
+<body>
+     <div class="child">box1</div>
+    
+    
+</body>
+</html>
